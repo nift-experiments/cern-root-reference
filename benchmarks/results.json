@@ -15,5 +15,23 @@
   "local_cold_complete_round1": 11.477
  },
  "details": "Round 2 Linode (raw samples, no 95% CI): base Doxygen 1.9.8 XML 10.03 s (1,928 files, 76.3 MB); publication-only cold 9.55-9.83 s; settled no-change 0.245 s (0 pages); edit 0.626-0.643 s (3 pages); template edit 2.90-2.97 s (1,926 pages). Expanded: Doxygen XML 15.70 s (3,001 files, 112 MB), extract+prepare 10.22 s, Nift build 3.76 s = 13.98 s, 45 MB public. No C++ compilation/plots/notebooks.",
- "source": "cern-campaign/evidence"
+ "source": "cern-campaign/evidence",
+ "round3": {
+  "host": "temporary Linode g6-dedicated-4 (deleted; raw samples, no CI)",
+  "nift": "4.24.0 primary; v4.25 task runner evaluated separately",
+  "results": {
+   "base_cold": "8.99-9.81",
+   "base_noop": "0.215-0.220",
+   "base_edit": "0.632-0.659",
+   "base_template": "2.93-2.95",
+   "expanded_cold": "12.86-14.27",
+   "expanded_noop": "0.291-0.298",
+   "base_pages": 1934,
+   "expanded_pages": 3008,
+   "verification_issues_base": 0,
+   "verification_issues_expanded": 0,
+   "targets_missed": true
+  },
+  "evidence": "campaign evidence/round3/ and repository verification/"
+ }
 }
