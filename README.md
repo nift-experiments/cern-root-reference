@@ -15,9 +15,9 @@ Not affiliated with, authorised by, sponsored by or endorsed by CERN or the upst
 
 Doxygen XML retained semantic extraction -> normalised API JSON contexts -> Nift HTML/search/sitemap. Subset: 11 core modules (464 headers + 385 .cxx sources), 1961 compounds, 24,069 members, 12,811 documented member probes, 1970 pages.
 
-- Routes/corpus: 1961 compounds (589 classes, 97 structs/unions etc), 24,069 members/signatures, 12,811 docs, 1970 pages.
-- Verification: 0 API issues: 1961/1961 pages, 24069/24069 members & signatures, 12811/12811 doc matches, 5583 anchors, 40768 links (before agent chrome trim); negative controls 4/4 detected.
-- Performance (faithful, local workstation, **not Linode-certified**): Local workstation: Doxygen XML 7.039 s + publication/extraction 4.438 s = 11.477 s cold complete for this subset (1963 XML files, 75.5 MB); publication-only cold 4.438 s (extract 2.64 s, API build 0.468 s, Nift build 1.004 s); settled no-change 0.272 s (0 pages); single compound edit 0.307 s (3 pages); shared template edit 1.289 s (1961 compounds). Full upstream ROOT (all modules, CUDA/ROOT runtime, plots, examples, notebooks) was not built; campaign measured the reproducible equivalent boundary for the pinned subset.
+- Routes/corpus: Base 11-module subset: 1,926 compounds / 1,935 API pages with Doxygen 1.9.8 (Round 1 Doxygen 1.15 count 1,961 retained in archive). Expanded 20-module scope: 2,999 compounds, 33,717 members, 3,008 pages.
+- Verification: Round 2 base: 0 issues (1,926/1,926 compounds, 1,935 API pages, 0 rebuilt no-change); expanded scope: 2,999/2,999 pages, 33,717/33,717 members and signatures verified, one known broken TOC anchor classTLatex.html#L15; negative controls 4/4 with clean recheck.
+- Performance (faithful, Round 2 Linode raw samples; no 95% CI; local Round 1 archive in campaign evidence): Round 2 Linode (raw samples, no 95% CI): base Doxygen 1.9.8 XML 10.03 s (1,928 files, 76.3 MB); publication-only cold 9.55-9.83 s; settled no-change 0.245 s (0 pages); edit 0.626-0.643 s (3 pages); template edit 2.90-2.97 s (1,926 pages). Expanded: Doxygen XML 15.70 s (3,001 files, 112 MB), extract+prepare 10.22 s, Nift build 3.76 s = 13.98 s, 45 MB public. No C++ compilation/plots/notebooks.
 
 ## Reproduce
 
@@ -34,7 +34,7 @@ Generated contexts and output trees are gitignored. Upstream source is fetched a
 
 ## Known limitations
 
-- Benchmarks were measured on a local Linux workstation, not a dedicated Linode; they are exploratory comparisons, not statistically certified Linode publication results. See campaign `evidence/provenance.json` and `HANDOVER.md`.
+- Round 2 benchmarks were measured on a temporary Linode g6-dedicated-4 as raw samples without 95% CI; Round 1 local measurements are archived. See campaign `evidence/round2/` and `HANDOVER.md`. Expanded ROOT Reference has one known TOC anchor; Open Data batch maintenance differs on 2-3 of 31,671 routes for batches >=10. No generated output is committed.
 - This is an experimental migration of the stated scope, not a claim of complete upstream replacement (see `investigation/KNOWN-DIVERGENCES.md`).
 - No official CERN endorsement or production deployment is implied.
 

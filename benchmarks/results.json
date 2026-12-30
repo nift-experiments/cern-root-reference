@@ -1,15 +1,19 @@
 {
  "repo": "cern-root-reference",
  "mode": "faithful",
- "host": "local workstation (not Linode-certified)",
+ "host": "Linode g6-dedicated-4 Round 2 raw samples (no 95% CI); Round 1 local measurements in campaign archive",
  "summary": {
-  "doxygen_xml": 7.039,
-  "cold_complete": 11.477,
-  "publication_only_cold": 4.438,
-  "noop": 0.272,
-  "edit": 0.307,
-  "template": 1.289
+  "linode_doxygen_xml_base": 10.03,
+  "linode_cold_publication_base": 9.55,
+  "linode_noop": 0.245,
+  "linode_edit": 0.626,
+  "linode_template": 2.97,
+  "expanded_compounds": 2999,
+  "expanded_members": 33717,
+  "expanded_pages": 3008,
+  "expanded_verify_issues": 1,
+  "local_cold_complete_round1": 11.477
  },
- "details": "Local workstation: Doxygen XML 7.039 s + publication/extraction 4.438 s = 11.477 s cold complete for this subset (1963 XML files, 75.5 MB); publication-only cold 4.438 s (extract 2.64 s, API build 0.468 s, Nift build 1.004 s); settled no-change 0.272 s (0 pages); single compound edit 0.307 s (3 pages); shared template edit 1.289 s (1961 compounds). Full upstream ROOT (all modules, CUDA/ROOT runtime, plots, examples, notebooks) was not built; campaign measured the reproducible equivalent boundary for the pinned subset.",
+ "details": "Round 2 Linode (raw samples, no 95% CI): base Doxygen 1.9.8 XML 10.03 s (1,928 files, 76.3 MB); publication-only cold 9.55-9.83 s; settled no-change 0.245 s (0 pages); edit 0.626-0.643 s (3 pages); template edit 2.90-2.97 s (1,926 pages). Expanded: Doxygen XML 15.70 s (3,001 files, 112 MB), extract+prepare 10.22 s, Nift build 3.76 s = 13.98 s, 45 MB public. No C++ compilation/plots/notebooks.",
  "source": "cern-campaign/evidence"
 }
